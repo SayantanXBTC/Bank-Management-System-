@@ -1,0 +1,14 @@
+# Java compiled classes
+*.class
+
+# Java serialized data
+*.ser
+
+# JAR builds
+*.jar
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
