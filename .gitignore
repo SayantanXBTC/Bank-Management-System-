@@ -1,14 +1,19 @@
-# Java compiled classes
+# Java
 *.class
-
-# Java serialized data
+*.jar
+target/
+out/
+*.log
 *.ser
 
-# JAR builds
-*.jar
-
-# VS Code
+# IDE
 .vscode/
+.idea/
+*.iml
 
-# Logs
-*.log
+# OS
+.DS_Store
+Thumbs.db
+
+# DB
+banking_data.db
